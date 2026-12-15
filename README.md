@@ -1,6 +1,6 @@
 # 🌐 守候网络 - 送 Emby 的专线机场
 
-> **更新月日：1205**
+> **更新月日：1215**
 
 **[👉 点击此处：前往守候网络官方注册地址](https://ncdn1.sntp.uk/auth/register?code=fULCzXZT)**
 
